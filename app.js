@@ -1,1 +1,1 @@
-console.log("Welcome to RailSathi! Happy journey, travellers!");
+"Welcome to RailSathi! Happy journey"
